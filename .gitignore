@@ -1,0 +1,19 @@
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Local data: distorted cutouts, FITS images and logs
+oki_data/
+*.pt
+*.pkl
+*.fits
+*.fits.fz
+
+# IDEs and OS files
+.idea/
+.vscode/
+.DS_Store
