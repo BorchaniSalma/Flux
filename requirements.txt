@@ -1,0 +1,9 @@
+# Versions used on NERSC (Python 3.11, NERSC conda env 24.1.0)
+astropy==6.0.0
+photutils==1.10.0
+numpy==1.26.3
+# TODO(Salma): pin these to the versions used on NERSC
+matplotlib
+torch
+torchvision
+pillow
